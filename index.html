@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>日和甜點 Hiyori Dessert | 線上客服</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div id="app">
+        <header class="shop-header">
+            <div class="logo">🍰 日和甜點 Hiyori</div>
+            <div class="status">
+                <span class="dot"></span> 營業中：12:00 - 20:00
+            </div>
+        </header>
+
+        <main class="chat-container">
+            <div id="chat-history" class="chat-history">
+                <!-- Messages will be injected here -->
+            </div>
+            
+            <div id="quick-replies" class="quick-replies">
+                <!-- Quick reply buttons -->
+                <button class="quick-btn" data-action="menu">▫️ 今日Menu</button>
+                <button class="quick-btn" data-action="order">▫️ 線上訂購</button>
+                <button class="quick-btn" data-action="delivery">▫️ 取貨需知</button>
+                <button class="quick-btn" data-action="faq">▫️ 甜點保存</button>
+            </div>
+        </main>
+
+        <footer class="input-area">
+            <input type="text" id="user-input" placeholder="請問有什麼我可以幫您的呢？..." autocomplete="off">
+            <button id="send-btn" class="send-btn">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 2L11 13M22 2L15 22L11 13M11 13L2 9L22 2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+        </footer>
+    </div>
+    <script type="module" src="./main.js"></script>
+</body>
+</html>
